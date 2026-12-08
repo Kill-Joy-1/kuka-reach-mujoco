@@ -1,0 +1,5 @@
+kuka_iiwa_14/
+results/sensor_log_*.csv
+__pycache__/
+*.pyc
+.venv/
